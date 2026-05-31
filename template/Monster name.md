@@ -1,0 +1,6 @@
+---
+folder: Monsters
+---
+**Locations:**
+
+**Drops:**

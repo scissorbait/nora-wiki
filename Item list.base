@@ -1,0 +1,15 @@
+views:
+  - type: cards
+    name: View
+    filters:
+      and:
+        - file.folder == "Items"
+    order:
+      - file.name
+      - id
+    sort:
+      - property: id
+        direction: ASC
+    image: note.img
+    cardSize: 150
+    imageFit: contain

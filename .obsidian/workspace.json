@@ -1,0 +1,324 @@
+{
+  "main": {
+    "id": "e259171c569097e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2d7645f99e19259",
+        "type": "tabs",
+        "dimension": 48.66771159874608,
+        "children": [
+          {
+            "id": "d5d5819c1fb7b4f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Susi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Susi"
+            }
+          },
+          {
+            "id": "8984e88a498c1c69",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Valoisa Bulbs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Valoisa Bulbs"
+            }
+          },
+          {
+            "id": "cb1722e5e708d72b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Plant Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plant Guide"
+            }
+          },
+          {
+            "id": "c6e49615bb2e18de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Epnal Cheese.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Epnal Cheese"
+            }
+          },
+          {
+            "id": "4e374f2f285bbc9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Items/Lilja Bulbs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lilja Bulbs"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "5f237cbac6139303",
+        "type": "tabs",
+        "dimension": 51.33228840125392,
+        "children": [
+          {
+            "id": "ec109f3b4180bc96",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Monsters/Thief.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thief"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "31e91f5bca9cc460",
+    "type": "split",
+    "children": [
+      {
+        "id": "243986ea00a788e1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "424e53e6ac02a37a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5f1ffc9dc7cc2ca0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d7107dc5394cfcaf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c8d7c0d9e624e35a",
+    "type": "split",
+    "children": [
+      {
+        "id": "4da2ae9993fb8ca5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49adf10811ef14a5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Monsters/Thief.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Thief"
+            }
+          },
+          {
+            "id": "f0c8653d31f90a61",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Items/Country Cake.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Country Cake"
+            }
+          },
+          {
+            "id": "29c034a7a689e415",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d640168e6c4332c5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2178e0f3fbf06087",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Items/Country Cake.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Country Cake"
+            }
+          }
+        ]
+      },
+      {
+        "id": "c8bd850ffe872410",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a202eab12cd5ce0a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "publish:Publish changes...": false,
+      "digitalgarden:Digital Garden Publication Center": false
+    }
+  },
+  "active": "424e53e6ac02a37a",
+  "lastOpenFiles": [
+    "README",
+    "Items/Lilja Bulbs.md",
+    "Pages",
+    "Items/Kaunis Copper.md",
+    "Items/Epnal Cheese.md",
+    "Items/Plant Guide.md",
+    "Items/Tammi Timber.md",
+    "Items/A Man's Forge.md",
+    "Monsters/Triney.md",
+    "Monsters/Susi.md",
+    "Items/Iron.md",
+    "Items/Naudan Milk.md",
+    "Items/Ukko Seeds.md",
+    "Items/Tammi Coal.md",
+    "template/Item name.md",
+    "Items/Tammi Logs.md",
+    "Locations/Aro Greatwood.md",
+    "Item list.base",
+    "Items/Vihron Ore.md",
+    "Monsters/Thief.md",
+    "Items/Vegetable Oil.md",
+    "Monsters/Apprentice.md",
+    "Items/Marja Berries.md",
+    "Items/Valoisa Bulbs.md",
+    "Items/Marja Seeds.md",
+    "Items/Tamberry Flower.md",
+    "Items/Liquorice Plant.md",
+    "Items/Kirsikka Cherry.md",
+    "Characters",
+    "Seasons",
+    "Locations",
+    "Monsters",
+    "Tutorial stuff",
+    "Images/Hay.png",
+    "Images/Fresh Grass.png",
+    "Images",
+    "Pasted image 20260529210252.png",
+    "Items",
+    "template"
+  ]
+}

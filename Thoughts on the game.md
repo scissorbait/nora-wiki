@@ -1,0 +1,5 @@
+It's very cute, but there are some pretty obvious problems as you play. I found it really hard to both figure out and remember where to get certain items. The Guide doesn't give quite enough information on item locations. There are hints and sometimes the descriptions are helpful, but a lot of the time I'm left feeling lost and jumping through locatoins trying to remember where I found something.
+
+I also don't think new recipes are implemented very well. You can view the recipes in your crafting menu after leaning them, but you don't get to know what the ingredients are until you discover them individually? It's just kind of inconvenient. 
+
+The crafting menu also cannot be sorted by item type, so you have to do a lot of scrolling to find whatever you want to make. The separate stations makes this a little better (if you know what station to go to), but it's still tough. 

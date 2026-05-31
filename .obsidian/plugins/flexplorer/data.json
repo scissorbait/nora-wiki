@@ -1,0 +1,486 @@
+{
+  "items": {
+    "/": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "README",
+        "Pages",
+        "Thoughts on the game.md",
+        "Tutorial stuff",
+        "Monsters",
+        "Items",
+        "Seasons",
+        "Locations",
+        "Characters",
+        "Images",
+        "template",
+        "Item list.base"
+      ]
+    },
+    "template": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Character name.md",
+        "Item name.md",
+        "Monster name.md"
+      ]
+    },
+    "Items": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "byName",
+      "customOrder": [
+        "Kaunis Copper.md",
+        "A Man's Forge.md",
+        "Plant Guide.md",
+        "Tammi Coal.md",
+        "Vihron Ore.md",
+        "Kirsikka Cherry.md",
+        "Iron.md",
+        "Salted Meat.md",
+        "Marja Seeds.md",
+        "Marja Berries.md",
+        "Lilja Bulbs.md",
+        "Rye.md",
+        "Ukko Seeds.md",
+        "Vegetable Oil.md",
+        "Leather.md",
+        "Water Crystal.md",
+        "Valoisa Flower.md",
+        "Liquorice Plant.md",
+        "Flour.md",
+        "Valoisa Bulbs.md",
+        "Tammi Logs.md",
+        "Tammi Timber.md",
+        "Epnal Cheese.md",
+        "Cheese Curd.md",
+        "Naudan Milk.md",
+        "Fruit Platter.md",
+        "Salty Liquorice.md",
+        "Salted Fish.md",
+        "Kiljohli Trout.md",
+        "Mineral Water.md",
+        "Mixture.md",
+        "Purified Water.md",
+        "Fog Water.md",
+        "Raw Meat.md",
+        "Tamberry.md",
+        "Stone.md",
+        "Calcite Stones.md",
+        "Silver Chronodrop.md",
+        "Dark Chronodrop.md",
+        "Light Chronodrop.md",
+        "Blue Chronodrop.md",
+        "Tikku Rations.md",
+        "Calcite.md",
+        "Tamberry Flower.md",
+        "Animal Fur.md",
+        "Pelt.md",
+        "Red Chronodrop.md",
+        "Fresh Grass.md",
+        "Cut Hay.md",
+        "Hay.md",
+        "Country Cake.md"
+      ]
+    },
+    "Items/Fresh Grass.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Hay.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Country Cake.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Images": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Hay.png",
+        "Fresh Grass.png"
+      ]
+    },
+    "Images/Fresh Grass.png": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Images/Hay.png": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Cut Hay.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Item list.base": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Red Chronodrop.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "1. On Battles.md",
+        "2. On Processing.md",
+        "3. On Foraging.md",
+        "4. On changing your party.md",
+        "5. On Dismantling.md",
+        "6. On Chronomancy.md"
+      ]
+    },
+    "Tutorial stuff/1. On Battles.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff/2. On Processing.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Pelt.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Animal Fur.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff/3. On Foraging.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tamberry Flower.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Calcite.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tikku Rations.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff/4. On changing your party.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff/5. On Dismantling.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Blue Chronodrop.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Light Chronodrop.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Dark Chronodrop.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Silver Chronodrop.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Calcite Stones.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Stone.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Tutorial stuff/6. On Chronomancy.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tamberry.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "template/Monster name.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Raw Meat.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Susi.md",
+        "Armored Thief.md",
+        "Thief.md",
+        "Apprentice.md",
+        "Behenoth.md",
+        "Feral Naudan.md",
+        "Musta Vesi.md",
+        "White Vesi.md",
+        "Blue Vesi.md",
+        "Triney.md",
+        "Stone Cubey.md",
+        "Naudan.md",
+        "Cubey.md"
+      ]
+    },
+    "Monsters/Cubey.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Naudan.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Stone Cubey.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Triney.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Blue Vesi.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/White Vesi.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Musta Vesi.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Feral Naudan.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Behenoth.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Apprentice.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Thief.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Armored Thief.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Purified Water.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Fog Water.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Mixture.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Mineral Water.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Locations": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Aro Greatwood.md"
+      ]
+    },
+    "Items/Kiljohli Trout.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Salted Fish.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Salty Liquorice.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Fruit Platter.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Naudan Milk.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Cheese Curd.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Epnal Cheese.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tammi Timber.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tammi Logs.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Valoisa Bulbs.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Seasons": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": []
+    },
+    "Items/Flour.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Liquorice Plant.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Valoisa Flower.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Water Crystal.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Leather.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Vegetable Oil.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Ukko Seeds.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Rye.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Lilja Bulbs.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Marja Berries.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Thoughts on the game.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Marja Seeds.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Salted Meat.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Characters": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Noora Brandor.md"
+      ]
+    },
+    "template/Character name.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Characters/Noora Brandor.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Iron.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Kirsikka Cherry.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Locations/Aro Greatwood.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Vihron Ore.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "template/Item name.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Tammi Coal.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Monsters/Susi.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Plant Guide.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/A Man's Forge.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Items/Kaunis Copper.md": {
+      "isPinned": false,
+      "isHidden": false
+    },
+    "Pages": {
+      "isPinned": false,
+      "isHidden": false,
+      "customOrder": [],
+      "sortOrder": "custom"
+    },
+    "README": {
+      "isPinned": false,
+      "isHidden": false
+    }
+  },
+  "pinnedFiles": [],
+  "showHidden": false,
+  "newItemPlacement": "top",
+  "persistOrderOnCreateDelete": true,
+  "debugMode": false
+}
